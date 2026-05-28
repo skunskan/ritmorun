@@ -1,0 +1,20 @@
+{
+  "name": "RitmoRun",
+  "short_name": "RitmoRun",
+  "description": "Calculadora movil de ritmos, tiempos y pasos para correr.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef7f1",
+  "theme_color": "#102018",
+  "categories": ["health", "sports", "utilities"],
+  "icons": [
+    {
+      "src": "icons/ritmorun.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
